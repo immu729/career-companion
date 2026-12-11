@@ -1,0 +1,14 @@
+{
+  "name": "Kai Sen",
+  "email": "kai.sen@example.test",
+  "phone": "+1 202-555-0143",
+  "sections": {
+    "summary":"Software engineer focused on accessible web applications and dependable HTTP services.",
+    "skills":"JavaScript, React, REST APIs, PostgreSQL, Git",
+    "experience":"Software Engineering Intern, Cedar Lab | Jan 2024 – Oct 2024\nBuilt backend services in JavaScript to validate requests and save application records in PostgreSQL.\nWrote integration tests for an HTTP service and improved keyboard navigation on a React form.",
+    "projects":"Application Tracker\nBuilt a responsive React form and a SQL-backed REST API for tracking application activity.\nAdded keyboard navigation and tested invalid inputs.",
+    "education":"Bachelor of Engineering in Information Technology, Example University | 2024",
+    "certifications":"",
+    "other":""
+  }
+}

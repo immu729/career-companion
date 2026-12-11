@@ -1,0 +1,13 @@
+**/.env
+**/.env.*
+**/node_modules
+**/dist
+**/uploads
+**/__pycache__
+**/*.pyc
+.model-cache
+.venv
+.git
+docs
+work
+output

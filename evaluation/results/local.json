@@ -1,0 +1,588 @@
+{
+  "dataset": "synthetic-relevance-v1",
+  "scoreVersion": "compatibility-v1",
+  "resumes": 4,
+  "jobs": 7,
+  "relevanceLabels": 28,
+  "extractionJobTexts": 5,
+  "dictionarySize": 50,
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "availableParallelism": 2
+  },
+  "model": {
+    "ready": true,
+    "embeddingReady": true,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+    "reason": null,
+    "modelLoadMs": 587.4
+  },
+  "extraction": {
+    "resumeSkills": {
+      "precision": 0.9444,
+      "recall": 1,
+      "truePositives": 17,
+      "predicted": 18,
+      "labeled": 17,
+      "cases": [
+        {
+          "id": "h1",
+          "correct": 4,
+          "predicted": 5,
+          "labeled": 4,
+          "falsePositives": [
+            "ui design"
+          ],
+          "falseNegatives": []
+        },
+        {
+          "id": "h2",
+          "correct": 5,
+          "predicted": 5,
+          "labeled": 5,
+          "falsePositives": [],
+          "falseNegatives": []
+        },
+        {
+          "id": "h3",
+          "correct": 4,
+          "predicted": 4,
+          "labeled": 4,
+          "falsePositives": [],
+          "falseNegatives": []
+        },
+        {
+          "id": "h4",
+          "correct": 4,
+          "predicted": 4,
+          "labeled": 4,
+          "falsePositives": [],
+          "falseNegatives": []
+        }
+      ]
+    },
+    "jdSkillPriority": {
+      "precision": 1,
+      "recall": 0.9444,
+      "truePositives": 17,
+      "predicted": 17,
+      "labeled": 18,
+      "cases": [
+        {
+          "id": "j1",
+          "correct": 3,
+          "predicted": 3,
+          "labeled": 3,
+          "falsePositives": [],
+          "falseNegatives": []
+        },
+        {
+          "id": "j2",
+          "correct": 3,
+          "predicted": 3,
+          "labeled": 3,
+          "falsePositives": [],
+          "falseNegatives": []
+        },
+        {
+          "id": "j3",
+          "correct": 5,
+          "predicted": 5,
+          "labeled": 5,
+          "falsePositives": [],
+          "falseNegatives": []
+        },
+        {
+          "id": "j4",
+          "correct": 3,
+          "predicted": 3,
+          "labeled": 4,
+          "falsePositives": [],
+          "falseNegatives": [
+            "terraform:required"
+          ]
+        },
+        {
+          "id": "j5",
+          "correct": 3,
+          "predicted": 3,
+          "labeled": 3,
+          "falsePositives": [],
+          "falseNegatives": []
+        }
+      ]
+    }
+  },
+  "ranking": {
+    "keyword": {
+      "verified": true,
+      "meanNdcgAt3": 1,
+      "examples": [
+        {
+          "resumeId": "h1",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "keyword",
+          "elapsedMs": 10.0482,
+          "order": [
+            {
+              "id": "frontend",
+              "score": 0.6667
+            },
+            {
+              "id": "fullstack",
+              "score": 0.4
+            },
+            {
+              "id": "backend",
+              "score": 0.3333
+            },
+            {
+              "id": "analytics",
+              "score": 0.25
+            },
+            {
+              "id": "dotnet",
+              "score": 0.25
+            },
+            {
+              "id": "data",
+              "score": 0
+            },
+            {
+              "id": "platform",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "resumeId": "h2",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "keyword",
+          "elapsedMs": 7.4425,
+          "order": [
+            {
+              "id": "data",
+              "score": 0.8
+            },
+            {
+              "id": "analytics",
+              "score": 0.5
+            },
+            {
+              "id": "platform",
+              "score": 0.25
+            },
+            {
+              "id": "backend",
+              "score": 0
+            },
+            {
+              "id": "dotnet",
+              "score": 0
+            },
+            {
+              "id": "frontend",
+              "score": 0
+            },
+            {
+              "id": "fullstack",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "resumeId": "h3",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "keyword",
+          "elapsedMs": 3.8942,
+          "order": [
+            {
+              "id": "platform",
+              "score": 1
+            },
+            {
+              "id": "data",
+              "score": 0.4
+            },
+            {
+              "id": "backend",
+              "score": 0.3333
+            },
+            {
+              "id": "analytics",
+              "score": 0.25
+            },
+            {
+              "id": "dotnet",
+              "score": 0
+            },
+            {
+              "id": "frontend",
+              "score": 0
+            },
+            {
+              "id": "fullstack",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "resumeId": "h4",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "keyword",
+          "elapsedMs": 3.3498,
+          "order": [
+            {
+              "id": "dotnet",
+              "score": 0.75
+            },
+            {
+              "id": "analytics",
+              "score": 0.25
+            },
+            {
+              "id": "backend",
+              "score": 0.1667
+            },
+            {
+              "id": "data",
+              "score": 0
+            },
+            {
+              "id": "frontend",
+              "score": 0
+            },
+            {
+              "id": "fullstack",
+              "score": 0
+            },
+            {
+              "id": "platform",
+              "score": 0
+            }
+          ]
+        }
+      ]
+    },
+    "tfidf": {
+      "verified": true,
+      "meanNdcgAt3": 0.993,
+      "examples": [
+        {
+          "resumeId": "h1",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "tfidf",
+          "elapsedMs": 39.3278,
+          "order": [
+            {
+              "id": "frontend",
+              "score": 0.0951
+            },
+            {
+              "id": "fullstack",
+              "score": 0.0734
+            },
+            {
+              "id": "backend",
+              "score": 0.0519
+            },
+            {
+              "id": "data",
+              "score": 0.0249
+            },
+            {
+              "id": "analytics",
+              "score": 0.0221
+            },
+            {
+              "id": "dotnet",
+              "score": 0.0215
+            },
+            {
+              "id": "platform",
+              "score": 0.0149
+            }
+          ]
+        },
+        {
+          "resumeId": "h2",
+          "ndcgAt3": 0.9721,
+          "verified": true,
+          "observedMode": "tfidf",
+          "elapsedMs": 19.6826,
+          "order": [
+            {
+              "id": "data",
+              "score": 0.0986
+            },
+            {
+              "id": "platform",
+              "score": 0.0751
+            },
+            {
+              "id": "analytics",
+              "score": 0.059
+            },
+            {
+              "id": "fullstack",
+              "score": 0.0375
+            },
+            {
+              "id": "frontend",
+              "score": 0.0356
+            },
+            {
+              "id": "backend",
+              "score": 0.0304
+            },
+            {
+              "id": "dotnet",
+              "score": 0.0215
+            }
+          ]
+        },
+        {
+          "resumeId": "h3",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "tfidf",
+          "elapsedMs": 21.5441,
+          "order": [
+            {
+              "id": "platform",
+              "score": 0.2597
+            },
+            {
+              "id": "data",
+              "score": 0.0988
+            },
+            {
+              "id": "backend",
+              "score": 0.0804
+            },
+            {
+              "id": "analytics",
+              "score": 0.0501
+            },
+            {
+              "id": "dotnet",
+              "score": 0.0467
+            },
+            {
+              "id": "fullstack",
+              "score": 0.0465
+            },
+            {
+              "id": "frontend",
+              "score": 0.0203
+            }
+          ]
+        },
+        {
+          "resumeId": "h4",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "tfidf",
+          "elapsedMs": 21.4447,
+          "order": [
+            {
+              "id": "dotnet",
+              "score": 0.1981
+            },
+            {
+              "id": "backend",
+              "score": 0.05
+            },
+            {
+              "id": "analytics",
+              "score": 0.0493
+            },
+            {
+              "id": "data",
+              "score": 0.0319
+            },
+            {
+              "id": "fullstack",
+              "score": 0.0297
+            },
+            {
+              "id": "frontend",
+              "score": 0.0191
+            },
+            {
+              "id": "platform",
+              "score": 0.0183
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "verified": true,
+      "meanNdcgAt3": 1,
+      "examples": [
+        {
+          "resumeId": "h1",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "hybrid",
+          "elapsedMs": 242.2607,
+          "order": [
+            {
+              "id": "frontend",
+              "score": 65.1529
+            },
+            {
+              "id": "fullstack",
+              "score": 49.2361
+            },
+            {
+              "id": "backend",
+              "score": 36.0051
+            },
+            {
+              "id": "analytics",
+              "score": 24.7291
+            },
+            {
+              "id": "dotnet",
+              "score": 24.451
+            },
+            {
+              "id": "platform",
+              "score": 9.7603
+            },
+            {
+              "id": "data",
+              "score": 8.2901
+            }
+          ]
+        },
+        {
+          "resumeId": "h2",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "hybrid",
+          "elapsedMs": 41.8176,
+          "order": [
+            {
+              "id": "data",
+              "score": 63.6471
+            },
+            {
+              "id": "analytics",
+              "score": 49.1936
+            },
+            {
+              "id": "platform",
+              "score": 28.0388
+            },
+            {
+              "id": "backend",
+              "score": 21.2305
+            },
+            {
+              "id": "dotnet",
+              "score": 6.1505
+            },
+            {
+              "id": "fullstack",
+              "score": 4.8382
+            },
+            {
+              "id": "frontend",
+              "score": 4.38
+            }
+          ]
+        },
+        {
+          "resumeId": "h3",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "hybrid",
+          "elapsedMs": 24.5344,
+          "order": [
+            {
+              "id": "platform",
+              "score": 88.2701
+            },
+            {
+              "id": "backend",
+              "score": 38.2741
+            },
+            {
+              "id": "data",
+              "score": 31.6058
+            },
+            {
+              "id": "analytics",
+              "score": 23.7247
+            },
+            {
+              "id": "dotnet",
+              "score": 8.243
+            },
+            {
+              "id": "fullstack",
+              "score": 7.0358
+            },
+            {
+              "id": "frontend",
+              "score": 5.0333
+            }
+          ]
+        },
+        {
+          "resumeId": "h4",
+          "ndcgAt3": 1,
+          "verified": true,
+          "observedMode": "hybrid",
+          "elapsedMs": 43.0482,
+          "order": [
+            {
+              "id": "dotnet",
+              "score": 65.2852
+            },
+            {
+              "id": "backend",
+              "score": 30.9306
+            },
+            {
+              "id": "analytics",
+              "score": 26.245
+            },
+            {
+              "id": "platform",
+              "score": 15.9834
+            },
+            {
+              "id": "data",
+              "score": 10.0239
+            },
+            {
+              "id": "fullstack",
+              "score": 9.0658
+            },
+            {
+              "id": "frontend",
+              "score": 8.3536
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cacheTiming": {
+    "coldTargetCacheMs": 242.2607,
+    "warmTargetCacheMs": 46.8217
+  }
+}

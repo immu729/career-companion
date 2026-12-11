@@ -1,0 +1,58 @@
+services:
+  mongo:
+    image: mongo:8.0
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'quit(db.adminCommand({ping: 1}).ok ? 0 : 1)'"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks: [database]
+  nlp:
+    build:
+      context: .
+      dockerfile: deployment/nlp.Dockerfile
+    environment:
+      MODEL_DIR: /models
+    volumes:
+      - type: bind
+        source: ./.model-cache
+        target: /models
+        read_only: true
+    networks: [language]
+  api:
+    build:
+      context: .
+      dockerfile: deployment/server.Dockerfile
+    environment:
+      PORT: 5050
+      MONGO_URI: mongodb://mongo:27017/careercompanion
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET via server/.env or the shell}
+      NLP_URL: http://nlp:8009
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      TRUST_PROXY: 1
+    depends_on:
+      mongo:
+        condition: service_healthy
+      nlp:
+        condition: service_started
+    networks: [database, language, frontend]
+  client:
+    build:
+      context: .
+      dockerfile: deployment/client.Dockerfile
+    ports:
+      - "127.0.0.1:${UI_PORT:-3000}:80"
+    depends_on:
+      api:
+        condition: service_started
+    networks: [frontend]
+volumes:
+  mongo-data:
+networks:
+  database:
+    internal: true
+  language:
+    internal: true
+  frontend:

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+uploads/
+.venv/
+__pycache__/
+*.pyc
+.model-cache/
+mongo-data/
+coverage/
+playwright-report/
+.DS_Store

@@ -1,0 +1,94 @@
+# ========================
+# Node.js & React
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+yarn.lock
+.pnp.*
+.pnp.js
+coverage/
+dist/
+build/
+.cache/
+.vite/
+.next/
+out/
+
+# ========================
+# Python / ML
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+*.h5
+*.pkl
+*.joblib
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.model
+*.weights
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+client/.env
+server/.env
+
+# ========================
+# Uploads / Binaries
+# ========================
+uploads/
+*.log
+*.sql
+*.sqlite3
+*.db
+*.dylib
+*.so
+*.dll
+*.exe
+*.bin
+*.class
+
+# Keep empty dirs with .gitkeep
+!.gitkeep
+
+# ========================
+# IDE & OS Files
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# ========================
+# Misc
+# ========================
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.tgz
+*.gz

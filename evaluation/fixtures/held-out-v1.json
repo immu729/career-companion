@@ -1,0 +1,37 @@
+{
+  "version": "synthetic-relevance-v1",
+  "relevanceScale": {"0":"Little task or skill overlap","1":"Some transferable task or skill evidence","2":"Several evidenced requirements or aligned responsibilities","3":"Strong demonstrated skill and responsibility overlap"},
+  "resumes": [
+    {
+      "id":"h1",
+      "lines":["Ari Ray","Skills","JavaScript, React, Git, PostgreSQL","Experience","UI intern | Feb 2024 – Sep 2024","Designed keyboard-operable intake forms with React and JavaScript. Added integration tests for invalid inputs.","Projects","Built a responsive bug tracker and an HTTP endpoint that saves entries to PostgreSQL."],
+      "skills":["git","javascript","react","sql"],
+      "relevance":{"backend":2,"frontend":3,"fullstack":3,"data":0,"platform":0,"analytics":1,"dotnet":0}
+    },
+    {
+      "id":"h2",
+      "lines":["Mira Lin","Skills","Python, scikit-learn, natural language processing, pandas","Experience","Research assistant | March 2023 – Dec 2024","Implemented a text retrieval pipeline and measured query ranking on relevance judgments.","Projects","Compared document ranking and classification with machine learning. Published a notebook that cleans spreadsheet data with Pandas."],
+      "skills":["machine learning","nlp","pandas","python","scikit-learn"],
+      "relevance":{"backend":0,"frontend":0,"fullstack":0,"data":3,"platform":1,"analytics":2,"dotnet":0}
+    },
+    {
+      "id":"h3",
+      "lines":["Devi Rao","Skills","Docker, AWS, Kubernetes, Python","Experience","Platform associate | Feb 2021 – Mar 2025","Maintained deployment health checks and investigated container failures in a Kubernetes cluster.","Projects","Automated container deployment and monitoring for a small API."],
+      "skills":["aws","docker","kubernetes","python"],
+      "relevance":{"backend":1,"frontend":0,"fullstack":0,"data":1,"platform":3,"analytics":0,"dotnet":0}
+    },
+    {
+      "id":"h4",
+      "lines":["Lee Sky","Skills","C#, .NET, SQL, Git","Experience","Application developer | Jan 2023 – Mar 2024","Maintained integration endpoints for a transactional workflow.","Projects","Built a C# inventory service and tested business rules against a relational database. Learning Docker."],
+      "skills":[".net","c#","git","sql"],
+      "relevance":{"backend":1,"frontend":0,"fullstack":1,"data":0,"platform":0,"analytics":1,"dotnet":3}
+    }
+  ],
+  "jobRequirements": [
+    {"id":"j1","title":"Frontend Engineer","text":"Must have: JavaScript and React. TypeScript is a plus; Docker is not required.","requirements":[["javascript","required"],["react","required"],["typescript","preferred"]]},
+    {"id":"j2","title":"API Developer","text":"Minimum qualifications:\nPython or Java\nExperience with REST APIs\nResponsibilities:\nDevelop data processing flows with SQL.","requirements":[["java|python","required"],["rest api","required"],["sql","uncertain"]]},
+    {"id":"j3","title":"Application Developer","text":"Required skills:\nC#, .NET and PostgreSQL.\nPreferred:\nDocker and NodeJS.","requirements":[["c#","required"],[".net","required"],["sql","required"],["docker","preferred"],["node.js","preferred"]]},
+    {"id":"j4","title":"Infrastructure Engineer","text":"Essential: AWS and Docker. Knowledge of Terraform is required.\nNice to have: Kubernetes.", "requirements":[["aws","required"],["docker","required"],["terraform","required"],["kubernetes","preferred"]]},
+    {"id":"j5","title":"Data Analyst","text":"Use data regularly.\nSQL with Python preferred.\nExpert in Microsoft Excel is mandatory.", "requirements":[["sql","preferred"],["python","preferred"],["excel","required"]]}
+  ]
+}
